@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pascal Amaliri - Profile Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article class="profile-card" data-testid="test-profile-card">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+        >
+          <span class="theme-icon light-icon">🌙</span>
+          <span class="theme-icon dark-icon">☀️</span>
+        </button>
+
+        <div class="card-content">
+          <figure class="avatar-container">
+            <img
+              src="images/IMG_2960.PNG"
+              alt="Pascal Amaliri - Software Engineer profile photo"
+              data-testid="test-user-avatar"
+              class="avatar-image"
+            />
+            <div class="contact-info">
+              <a href="tel:+2347062940343" class="contact-item">
+                <span class="contact-icon">📞</span>
+                <span class="contact-text">+234 706 294 0343</span>
+              </a>
+              <a href="mailto:pascalamaliri@gmail.com" class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <span class="contact-text">pascalamaliri@gmail.com</span>
+              </a>
+            </div>
+          </figure>
+
+          <div class="profile-info">
+            <div class="profile-header">
+              <h1 data-testid="test-user-name" class="user-name">
+                Pascal Amaliri
+                <span class="verified-badge" aria-label="Verified user">✓</span>
+              </h1>
+              <p data-testid="test-user-bio" class="user-bio">
+                Software Engineer - Focus on turning ideas into codes that solve
+                daily problems.
+              </p>
+            </div>
+
+            <div aria-label="Social media links">
+              <ul data-testid="test-user-social-links" class="social-links">
+                <li>
+                  <a
+                    href="https://x.com/chisax_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-twitter"
+                    class="social-link"
+                  >
+                    <img
+                      src="https://cdn.simpleicons.org/x/000000"
+                      alt="x logo"
+                    />
+                    X
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://linkedin.com/in/pascal-amaliri"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-linkedin"
+                    class="social-link"
+                  >
+                    <img src="images/linkedin.png" alt="linkedin logo" />
+                    LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/PascalAmah"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-github"
+                    class="social-link"
+                  >
+                    <img
+                      src="https://cdn.simpleicons.org/github/181717"
+                      alt="github logo"
+                    />
+                    GitHub
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="time-display">
+              <span class="time-label">Current Time (ms):</span>
+              <code
+                data-testid="test-user-time"
+                class="user-time"
+                aria-live="polite"
+              ></code>
+            </div>
+
+            <section class="interests-section">
+              <h2 class="section-title">Hobbies & Interests</h2>
+              <ul
+                data-testid="test-user-hobbies"
+                class="interests-list hobbies-list"
+              >
+                <li>🎨 Software Design</li>
+                <li>📚 Reading books</li>
+                <li>🏃‍♀️ Running & fitness</li>
+                <li>☕ Coffee tasting</li>
+                <li>🎵 Listening to music</li>
+                <li>✈️ Traveling to new places</li>
+              </ul>
+            </section>
+
+            <section class="interests-section">
+              <h2 class="section-title">Dislikes</h2>
+              <ul
+                data-testid="test-user-dislikes"
+                class="interests-list dislikes-list"
+              >
+                <li>❌ Poor code structure</li>
+                <li>🐌 Slow loading websites</li>
+                <li>🎭 Cluttered interfaces</li>
+                <li>⏰ Being late</li>
+                <li>🌧️ Rainy weather</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
